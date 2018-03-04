@@ -5,7 +5,7 @@ Page after adding a book:
 ![](https://github.com/NikhilaChinthakindhi/InClass7/blob/master/1.PNG)
 
 
-Page after updating the book details:
+Page after updating the author of the book:
 
 ![](https://github.com/NikhilaChinthakindhi/InClass7/blob/master/2.PNG)
 
